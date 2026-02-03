@@ -1,0 +1,10 @@
+Feb  3 06:00:01 kali systemd[1]: Starting Daily apt upgrade and clean activities...
+Feb  3 06:00:02 kali systemd[1]: Finished Daily apt upgrade and clean activities.
+Feb  3 06:01:10 kali CRON[1234]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Feb  3 06:01:10 kali CRON[1234]: pam_unix(cron:session): session closed for user root
+Feb  3 06:02:00 kali sudo[2222]: kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/journalctl -n 50
+Feb  3 06:02:00 kali sudo[2222]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Feb  3 06:02:00 kali sudo[2222]: pam_unix(sudo:session): session closed for user root
+Feb  3 06:03:00 kali kernel: 00:00:00.000000 SHCLX11 Shared Clipboard: Converting X11 format index 0x1 to VBox format 0x2 failed
+Feb  3 06:04:00 kali rtkit-daemon[999]: Supervising 2 threads of 1 processes of 1 users.
+Feb  3 06:05:00 kali dbus-daemon[777]: [session uid=1000 pid=888 pidfd=33] Successfully activated service 'org.xfce.Xfconf'
